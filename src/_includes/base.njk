@@ -97,5 +97,8 @@
     </div>
   </div>
 </footer>
+{%- if site.cfAnalyticsToken %}
+<script type="module" src="https://static.cloudflareinsights.com/beacon.min.js" data-cf-beacon='{"token": "{{ site.cfAnalyticsToken }}"}'></script>
+{%- endif %}
 </body>
 </html>
