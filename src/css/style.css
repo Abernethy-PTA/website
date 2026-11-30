@@ -272,6 +272,24 @@ body {
 
 .notice a { color: var(--orange-deep); font-weight: 600; }
 
+.feature {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(17rem, 100%), 1fr));
+  gap: 1.5rem;
+  align-items: center;
+  background: var(--card);
+  border: 2px solid var(--navy);
+  border-radius: var(--radius);
+  box-shadow: var(--shadow);
+  padding: 1.25rem;
+  margin: 0 0 1.5rem;
+}
+
+.feature img { display: block; width: 100%; height: auto; border-radius: 8px; }
+.feature h2 { margin: 0 0 0.5rem; }
+.feature p { margin: 0 0 1rem; }
+.feature-kicker { font-weight: 800; color: var(--orange-deep); }
+
 /* ----- page chrome ----- */
 
 .page { padding-top: 2.25rem; padding-bottom: 3.5rem; }

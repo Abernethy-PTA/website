@@ -19,6 +19,18 @@ eleventyNavigation:
 
 <section class="home-section">
   <div class="wrap">
+    <div class="feature">
+      <a class="feature-img" href="/events/helping-hands/"><img src="/img/helping-hands-flyer.jpg" alt="Flyer for the Helping Hands, Positive Classrooms! parent volunteer workshop" width="1280" height="856"></a>
+      <div class="feature-body">
+        <p class="feature-kicker">Monday, November 30 · 7–8 pm · Abernethy Auditorium or Google Meet</p>
+        <h2>Helping Hands, Positive Classrooms!</h2>
+        <p>A parent volunteer workshop on the science of supporting student behavior, led by Alice Graham, PhD. Learn practical, evidence-based strategies for the classroom. Childcare and snacks provided.</p>
+        <div class="btn-row" style="margin:0">
+          <a class="btn btn-tomato" href="/events/helping-hands/">Workshop details →</a>
+          <a class="btn" href="https://www.konstella.com/app/school/62226dc1091a1ea101b6924d/signups/6afe462aee9a2649263fd76d">Sign up</a>
+        </div>
+      </div>
+    </div>
     <div class="notice">
       <strong>Abernethy and Rightsizing.</strong> PPS may close up to 14 schools at the end of this school year. <a href="/rightsizing/">Learn what’s happening and take action →</a>
     </div>
