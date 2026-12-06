@@ -29,7 +29,7 @@ Start here: [PPS kindergarten info](https://www.pps.net/connect-to-k) · [Enroll
 
 ## After school programs
 
-See the [fall schedule of enrichment programs at Abernethy](/programs/after-school/) — classes are added as programs receive permission to operate onsite. Questions either way: [afterschool@supportabernethy.org](mailto:afterschool@supportabernethy.org)
+See the [current schedule of enrichment programs at Abernethy](/programs/after-school/) — classes are added as programs receive permission to operate onsite. Questions either way: [afterschool@supportabernethy.org](mailto:afterschool@supportabernethy.org)
 
 ## Join the PTA
 

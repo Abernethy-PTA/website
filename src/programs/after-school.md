@@ -1,6 +1,6 @@
 ---
 title: After School Programs
-summary: Live fall enrichment schedule — music, art, sports, science, languages, and more.
+summary: Live enrichment schedule — music, art, sports, science, languages, and more.
 eleventyNavigation:
   key: After School Programs
   parent: Programs
@@ -8,7 +8,7 @@ eleventyNavigation:
 templateEngineOverride: md
 ---
 
-Here's the fall lineup of on-campus after school enrichment programs at Abernethy. This page pulls directly from the committee's live schedule, so it's always current. Questions: [afterschool@supportabernethy.org](mailto:afterschool@supportabernethy.org)
+Here's the current lineup of on-campus after school enrichment programs at Abernethy. This page pulls directly from the committee's live schedule, so it's always current. Questions: [afterschool@supportabernethy.org](mailto:afterschool@supportabernethy.org)
 
 ## Weekly schedule
 
