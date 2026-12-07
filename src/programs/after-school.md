@@ -92,6 +92,16 @@ Here's the current lineup of on-campus after school enrichment programs at Abern
     rows.slice(1).forEach(function (cells) {
       var slice = cells.slice(0, nCols);
       if (slice.every(function (c) { return !c.trim(); })) { return; }
+      var termCell = slice.filter(function (c) { return /^\s*Term:/i.test(c); })[0];
+      if (termCell) {
+        var label = termCell.replace(/^\s*Term:\s*/i, "").trim();
+        if (label) {
+          var t = document.createElement("p");
+          el("strong", t).textContent = label;
+          container.insertBefore(t, wrap);
+        }
+        return;
+      }
       if (slice.some(function (c) { return c.trim().indexOf("Notes:") === 0; })) {
         slice.forEach(function (c) {
           c.split("\n").forEach(function (line) {
